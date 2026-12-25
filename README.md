@@ -1,6 +1,8 @@
 # Learnerly Engineering Skills
 
-Canonical, reusable Codex skills and native custom agents for Learnerly repositories.
+Canonical, reusable Codex skills for Learnerly repositories. Agent definitions and
+shared project context live in the separate `learnerly-engineering-agents` and
+`learnerly-engineering-context` repositories.
 
 This is tooling for engineering workflows, not a product service. It adds no backend,
 framework, cloud, container, or application code. The Instructor repository remains

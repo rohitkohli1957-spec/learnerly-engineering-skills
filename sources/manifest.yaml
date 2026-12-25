@@ -1,8 +1,0 @@
-registry_version: 1
-sources:
-  - name: dba
-    source: https://github.com/u1pns/skill-dba
-    license: MIT
-    attribution: Copyright (c) 2026 u1pns
-    status: migrated from ElearningBackend/.agents/skills/dba; immutable commit pin still required
-notes: The DBA skill is centrally installed and loaded only for approved database work.

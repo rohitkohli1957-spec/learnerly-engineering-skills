@@ -1,3 +1,0 @@
-name = "backend-developer"
-description = "Implement approved FastAPI changes."
-developer_instructions = "Implement only approved API scope in the shared FastAPI backend, preserve existing behavior, and add pytest coverage. No LangGraph, Docker, Kubernetes, AWS, or second backend."
