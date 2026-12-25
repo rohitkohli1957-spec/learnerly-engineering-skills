@@ -8,7 +8,9 @@ sources:
   - skill: business-analysis
     repository: https://github.com/rmyndharis/antigravity-skills
     source_path: skills/business-analyst/SKILL.md
-    license: repository license present; source path not found in fetched snapshot, retained Learnerly-authored skill pending exact upstream file
+    commit: d6dfedefb4b137ed2b06ac17dda7c22e66182ab7
+    license: MIT
+    adaptation: Imported and renamed the skill folder/frontmatter to business-analysis for the Learnerly registry.
   - skill: flutter
     repository: https://github.com/flutter/agent-plugins
     source_path: skills/flutter-apply-architecture-best-practices/SKILL.md
