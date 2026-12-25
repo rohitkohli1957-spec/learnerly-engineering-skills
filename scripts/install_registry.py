@@ -10,8 +10,8 @@ AGENT_DST = Path.home() / ".codex" / "agents"
 def main():
     SKILL_DST.mkdir(parents=True, exist_ok=True)
     AGENT_DST.mkdir(parents=True, exist_ok=True)
-    for source in (ROOT / "skills").glob("**/SKILL.md"):
-        target = SKILL_DST / source.parent.relative_to(ROOT / "skills")
+    for source in (ROOT / "software-architect", ROOT / "flutter", ROOT / "postgresql", ROOT / "python-fastapi"):
+        target = SKILL_DST / source.name
         if target.exists():
             shutil.rmtree(target)
         shutil.copytree(source.parent, target)

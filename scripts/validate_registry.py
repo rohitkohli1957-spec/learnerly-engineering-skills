@@ -7,7 +7,8 @@ except ModuleNotFoundError:
 
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
-for path in (ROOT / "skills").glob("**/SKILL.md"):
+for path in (ROOT / "software-architect", ROOT / "flutter", ROOT / "postgresql", ROOT / "python-fastapi"):
+    path = path / "SKILL.md"
     text = path.read_text()
     if not text.startswith("---\n") or "name:" not in text.split("---\n", 2)[1]:
         errors.append(f"invalid frontmatter: {path}")
