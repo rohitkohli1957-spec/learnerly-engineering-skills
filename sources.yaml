@@ -1,0 +1,7 @@
+sources:
+  - skill: software-architect
+    repository: https://github.com/Chris-Graffagnino/software-architect
+    commit: b5831ff93dbe02adfd2a7616300bc7e37e26c3d6
+    license: MIT
+    upstream_version: 1.1.0
+    adaptation: Imported with references, assets, and license; Learnerly-specific workflow remains in agent governance.
