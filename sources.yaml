@@ -38,3 +38,33 @@ sources:
     source_path: skills/test-suite-architect
     license: skill LICENSE included
     adaptation: adapted name to qa-testing
+  - skill: domain-discovery
+    repository: https://github.com/NickMoignard/okf-domain-elicit
+    commit: 861d1b483b209a9a705e3e6d9b4d077cd4bacfc6
+    source_path: SKILL.md
+    license: MIT
+  - skill: domain-analysis
+    repository: https://github.com/tech-leads-club/agent-skills
+    commit: 5f4930b79f6b9f2e7df76d4dc21376a88e95b5e0
+    source_path: packages/skills-catalog/skills/(architecture)/domain-analysis
+    license: CC-BY-4.0 for maintainer-authored skill content; attribution required
+  - skill: domain-driven-design
+    repository: https://github.com/aristorinjuang/ddd-agent-skill
+    commit: 36cfcd49777ef9217fab45a7fc0d85f13e73dc4f
+    source_path: SKILL.md and references/templates
+    license: MIT
+  - skill: event-storming
+    repository: https://github.com/palazer/ddd-agent
+    commit: 51754795395121920503e33ff158b5bf32281747
+    source_path: skills/event-storming
+    license: dual-license repository; file-level review required
+  - skill: bounded-context-mapping
+    repository: https://github.com/palazer/ddd-agent
+    commit: 51754795395121920503e33ff158b5bf32281747
+    source_path: skills/context-mapping
+    license: dual-license repository; file-level review required
+  - skill: domain-modeling
+    repository: https://github.com/full-stack-skills/ddd-skills
+    commit: 1e0f515bc5ae13945037c4ddadab6d40fcd8b20c
+    source_path: skills/ddd-domain-designer
+    license: Apache-2.0
