@@ -8,4 +8,7 @@
 5. Material scope changes require a new plan and approval.
 6. Move completed plans to `plans/completed/` with validation evidence.
 
+Business requirements and architecture are separate approval gates. Development agents
+must receive both approved artifacts before implementation starts.
+
 This is procedural guidance, not a security boundary.
