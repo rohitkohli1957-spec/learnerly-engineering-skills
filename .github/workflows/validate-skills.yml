@@ -1,0 +1,16 @@
+name: Validate centralized skills
+on:
+  push:
+    paths: ['.agents/**', 'AGENTS.md', '.gitmodules', 'scripts/**']
+  pull_request:
+    paths: ['.agents/**', 'AGENTS.md', '.gitmodules', 'scripts/**']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.x'}
+      - run: python scripts/validate_registry.py
