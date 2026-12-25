@@ -14,7 +14,7 @@ def main():
         target = SKILL_DST / source.name
         if target.exists():
             shutil.rmtree(target)
-        shutil.copytree(source.parent, target)
+        shutil.copytree(source, target)
     for source in (ROOT / ".codex" / "agents").glob("*.toml"):
         shutil.copy2(source, AGENT_DST / source.name)
     print(f"Installed skills to {SKILL_DST} and agents to {AGENT_DST}")
