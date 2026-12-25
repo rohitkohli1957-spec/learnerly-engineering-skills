@@ -1,5 +1,5 @@
 ---
-name: fastapi-best-practices
+name: python-fastapi
 description: Build and review FastAPI endpoints consistently.
 ---
 # FastAPI practices

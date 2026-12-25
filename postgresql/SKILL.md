@@ -1,5 +1,5 @@
 ---
-name: postgresql-design
+name: postgresql
 description: Review PostgreSQL schemas and migrations when PostgreSQL is actually in scope.
 ---
 # PostgreSQL design

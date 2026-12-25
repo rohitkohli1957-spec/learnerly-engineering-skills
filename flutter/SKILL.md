@@ -1,5 +1,5 @@
 ---
-name: flutter-architecture
+name: flutter
 description: Design maintainable Flutter features within existing app conventions.
 ---
 # Flutter architecture
