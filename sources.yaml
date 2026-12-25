@@ -5,3 +5,34 @@ sources:
     license: MIT
     upstream_version: 1.1.0
     adaptation: Imported with references, assets, and license; Learnerly-specific workflow remains in agent governance.
+  - skill: business-analysis
+    repository: https://github.com/rmyndharis/antigravity-skills
+    source_path: skills/business-analyst/SKILL.md
+    license: repository license present; source path not found in fetched snapshot, retained Learnerly-authored skill pending exact upstream file
+  - skill: flutter
+    repository: https://github.com/flutter/agent-plugins
+    source_path: skills/flutter-apply-architecture-best-practices/SKILL.md
+    commit: fetched shallow snapshot; pin before external publication
+  - skill: flutter-testing
+    repository: https://github.com/flutter/agent-plugins
+    source_path: skills/flutter-testing
+    status: catalog path not present in fetched snapshot; retained existing Learnerly skill pending source resolution
+  - skill: python-fastapi
+    repository: https://github.com/suleyman/fullstack-agent-skills
+    source_path: skills/python-fastapi
+    license: MIT
+    commit: fetched shallow snapshot; pin before external publication
+  - skill: postgresql
+    repository: https://github.com/supabase/agent-skills
+    source_path: skills/supabase-postgres-best-practices
+    license: MIT
+    commit: fetched shallow snapshot; adapted name to postgresql
+  - skill: api-contracts
+    repository: https://github.com/andrevictor20/xp-multiagent-kit
+    source_path: .agents/skills/api-contracts
+    license: source repository license requires separate review
+  - skill: qa-testing
+    repository: https://github.com/zebbern/claude-code-guide
+    source_path: skills/test-suite-architect
+    license: skill LICENSE included
+    adaptation: adapted name to qa-testing
